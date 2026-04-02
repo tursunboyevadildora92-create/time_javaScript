@@ -1,0 +1,19 @@
+body{
+color: rgb(102, 3, 107);
+text-align: center;
+background-image: url(/0-5000x3333.jpg);
+background-repeat: no-repeat;
+background-size: 100%;
+
+
+
+
+
+
+}
+
+.ddd{
+display: flex;
+justify-content: center;
+
+}
